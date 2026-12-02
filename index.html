@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faeee4">
+  <title>Cataleya Restaurante | Beneficios</title>
+  <meta name="description" content="Descubre los beneficios y experiencias especiales de Cataleya Restaurante.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="cataleya-page">
+    <header class="site-header">
+      <div class="header-decoration" aria-hidden="true"></div>
+      <a class="brand" href="#registro" aria-label="Cataleya Restaurante, formulario de beneficios">
+        <img src="img/logo.webp" alt="Cataleya Restaurante" width="322" height="225">
+      </a>
+      <nav class="navigation" aria-label="Navegación principal">
+        <a href="https://upaentertainment.com/cataleya/" data-link="menu" target="_blank" rel="noopener noreferrer">Menú</a>
+        <a href="https://ig.me/m/cataleya_restobar/" data-link="reservas" target="_blank" rel="noopener noreferrer">Reservas</a>
+        <a href="https://wa.me/573156860356" data-link="contacto" target="_blank" rel="noopener noreferrer">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="hero" id="registro">
+      <section class="intro" aria-labelledby="main-title">
+        <span class="accent-line" aria-hidden="true"></span>
+        <h1 id="main-title"><img class="heading-art" src="img/titulo.webp" width="635" height="235" alt="Déjanos tus datos"></h1>
+        <p>Regístrate y disfruta una bola de helado gratis<br class="desktop-break"> en Cataleya Resto Bar. Un beneficio<br class="desktop-break"> especial para endulzar tu visita.</p>
+      </section>
+
+      <section class="form-card" aria-label="Formulario de beneficios">
+        <img class="form-emblem" src="img/cubiertos.webp" width="197" height="104" alt="" aria-hidden="true">
+        <form id="benefit-form" method="post" enctype="application/x-www-form-urlencoded">
+          <div hidden aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" autocomplete="name" minlength="2" maxlength="120" required>
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" type="tel" placeholder="Tu número de WhatsApp" autocomplete="tel" inputmode="tel" maxlength="30" required>
+          </div>
+          <div class="field">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" placeholder="Tu correo electrónico" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="consent" id="consent-block" hidden>
+            <label><input type="checkbox" id="consent" name="consentimiento" value="si"> <span>Autorizo a Cataleya Restaurante a tratar mis datos para gestionar este beneficio, evitar registros duplicados y atender solicitudes relacionadas con el registro.</span></label>
+            <details class="privacy-notice"><summary>Información sobre tus datos</summary><p>Usamos tu nombre, WhatsApp y correo para administrar el beneficio. Puedes solicitar acceso, corrección, actualización o supresión de tus datos y consultar la política de tratamiento de datos del restaurante por medio de <a href="https://wa.me/573156860356" target="_blank" rel="noopener noreferrer">nuestro contacto de WhatsApp</a>.</p></details>
+          </div>
+          <button class="submit-button" type="submit" disabled><span>Quiero mi beneficio</span><svg viewBox="0 0 36 28" aria-hidden="true" fill="none"><path d="M2 14h30m-11-11 11 11-11 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+        <noscript><p>Activa JavaScript para utilizar este formulario.</p></noscript>
+      </section>
+    </main>
+    <div class="mobile-art" aria-hidden="true"></div>
+    <p id="nav-status" class="nav-status" role="status" hidden></p>
+  </div>
+</body>
+</html>
